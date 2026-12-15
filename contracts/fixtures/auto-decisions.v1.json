@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "decisions": [
+    {
+      "at": "2026-12-15T14:00:03.000Z",
+      "action": "swap",
+      "reason": "exit-threshold",
+      "from": "work-a",
+      "to": "work-b",
+      "applied": true,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 88,
+      "message": "Work A reached the threshold; going to Work B, whose week resets soon with leftover.",
+      "rejected": [
+        {
+          "accountId": "work-c",
+          "reason": "lower-ranked"
+        },
+        {
+          "accountId": "work-d",
+          "reason": "below-min-slack"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T13:59:41.000Z",
+      "action": "keep",
+      "reason": "active-within-limit",
+      "from": "work-a",
+      "to": null,
+      "applied": false,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 84,
+      "message": "Work A is at 84%, within the limit.",
+      "rejected": []
+    },
+    {
+      "at": "2026-12-15T13:52:10.000Z",
+      "action": "keep",
+      "reason": "burn-expiring",
+      "from": "work-a",
+      "to": null,
+      "applied": false,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 79,
+      "message": "The week of Work A resets soon with leftover; spending it to the end.",
+      "rejected": []
+    },
+    {
+      "at": "2026-12-15T13:41:00.000Z",
+      "action": "swap",
+      "reason": "return-preferred",
+      "from": "work-c",
+      "to": "work-a",
+      "applied": true,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 35,
+      "message": "Work A (the preferred class) has plenty of headroom; returning to it.",
+      "rejected": [
+        {
+          "accountId": "personal",
+          "reason": "lower-ranked"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T12:30:12.000Z",
+      "action": "swap",
+      "reason": "balance-spread",
+      "from": "work-a",
+      "to": "work-c",
+      "applied": true,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 71,
+      "message": "Work A is clearly more loaded than Work C; moving the slot to the lightest.",
+      "rejected": []
+    },
+    {
+      "at": "2026-12-15T11:05:50.000Z",
+      "action": "keep",
+      "reason": "min-interval",
+      "from": "work-b",
+      "to": null,
+      "applied": false,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 86,
+      "message": "Swapped a few minutes ago; waiting for the minimum interval.",
+      "rejected": []
+    },
+    {
+      "at": "2026-12-15T10:20:00.000Z",
+      "action": "keep",
+      "reason": "guard-paused",
+      "from": "work-b",
+      "to": null,
+      "applied": false,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": null,
+      "message": "The guard paused the automatic swap.",
+      "rejected": []
+    },
+    {
+      "at": "2026-12-15T09:40:30.000Z",
+      "action": "swap",
+      "reason": "exit-blocked",
+      "from": "work-b",
+      "to": "work-a",
+      "applied": true,
+      "unattended": true,
+      "origin": "limit-hook",
+      "worstPercent": 100,
+      "message": "Work B is blocked by a usage limit; going to Work A.",
+      "rejected": [
+        {
+          "accountId": "personal",
+          "reason": "folder-policy"
+        },
+        {
+          "accountId": "work-d",
+          "reason": "blocked-until 2026-12-15T12:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T08:15:00.000Z",
+      "action": "keep",
+      "reason": "no-lighter",
+      "from": "work-a",
+      "to": null,
+      "applied": false,
+      "unattended": true,
+      "worstPercent": 86,
+      "message": "No other account is lighter; staying on Work A.",
+      "rejected": []
+    },
+    {
+      "at": "2026-12-15T07:00:00.000Z",
+      "action": "keep",
+      "reason": "priority-hold",
+      "from": "work-b",
+      "to": null,
+      "applied": false,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 30,
+      "message": "Priority of Work B is running; keeping it in the slot.",
+      "rejected": []
+    },
+    {
+      "at": "2026-12-15T06:30:00.000Z",
+      "action": "keep",
+      "reason": "future-reason-code",
+      "from": "work-a",
+      "to": null,
+      "applied": false,
+      "unattended": true,
+      "origin": "scheduled",
+      "worstPercent": 20,
+      "message": "A reason this app does not know yet.",
+      "rejected": []
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"version":1,"event":"confirm-required","at":"2026-01-10T12:00:00.000Z","nonce":"Zr3Nonce-9fixture","method":"button","action":"account-add","summary":"Add the account \"Personal B\" (personal-b): you will sign in twice in the browser, once to store it and once to measure its usage.","expiresAt":"2026-01-10T12:02:00.000Z","timeoutSeconds":120}
+{"version":1,"event":"confirmed","at":"2026-01-10T12:00:03.000Z","method":"button"}
+{"version":1,"event":"started","at":"2026-01-10T12:00:03.100Z","id":"personal-b","label":"Personal B","class":"personal","replace":false,"steps":["vault-login","measurement-login"]}
+{"version":1,"event":"browser-url","at":"2026-01-10T12:00:03.200Z","purpose":"vault","url":"https://login.example.com/oauth/authorize?state=fixture-1"}
+{"version":1,"event":"failed","at":"2026-01-10T12:00:30.000Z","stage":"verify","code":"same-real-account","message":"This is the same real account as work-a. Nothing was stored; an account has a single id."}
+{"version":1,"error":{"code":"same-real-account","message":"This is the same real account as work-a. Nothing was stored; an account has a single id."}}

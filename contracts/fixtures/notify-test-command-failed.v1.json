@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "wouldUse": "command",
+  "sentThrough": null,
+  "failed": true,
+  "delivered": false,
+  "errorCode": "command-failed"
+}

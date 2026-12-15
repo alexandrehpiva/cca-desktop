@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "wouldUse": "whatsapp",
+  "sentThrough": "whatsapp",
+  "failed": false,
+  "delivered": true,
+  "errorCode": null
+}

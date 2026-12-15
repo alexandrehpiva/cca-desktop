@@ -1,0 +1,2 @@
+{"nonce":"sK76kRi129u85nDiQ7hRUA","method":"button","action":"settings-grant","summary":"Allow cca to resume, by itself, the Claude Code sessions that a usage limit stopped.","expiresAt":"2026-12-14T15:16:55.581Z","timeoutSeconds":120,"version":1,"event":"confirm-required","at":"2026-12-14T15:14:55.582Z"}
+{"version":1,"error":{"code":"not-confirmed","message":"The owner did not allow it. Nothing was changed.","detail":{"reason":"denied"}}}

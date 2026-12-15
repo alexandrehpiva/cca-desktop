@@ -1,0 +1,13 @@
+[
+  {
+    "kind": "confirm-required",
+    "requestId": 1,
+    "method": "button",
+    "action": "priority-start",
+    "summary": "Keep the account Work B in the slot for 05:00. This replaces the priority of Work C (01:20 left).",
+    "timeoutSeconds": 120
+  },
+  {
+    "kind": "confirmed"
+  }
+]

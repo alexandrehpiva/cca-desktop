@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "simulated": true,
+  "at": "2026-12-15T14:00:10.000Z",
+  "configFound": true,
+  "decision": {
+    "action": "keep",
+    "reason": "burn-expiring",
+    "from": "work-a",
+    "to": null,
+    "fromWorst": {
+      "percent": 92,
+      "window": "week"
+    },
+    "toWorst": null,
+    "message": "The week of Work A resets at 23:00 with leftover; spending it to the end.",
+    "excluded": [],
+    "rejected": [],
+    "comebackAt": null,
+    "comebackAccountId": null,
+    "situationKey": null,
+    "waitingAccountIds": [],
+    "plan": {
+      "limitingWindow": "week",
+      "resetAt": "2026-12-15T23:00:00.000Z",
+      "nearReset": true,
+      "exitAtPercent": 95,
+      "projectedPercent": null,
+      "projectionExceeds": false,
+      "ratePerMinute": null,
+      "minutesToLimit": null,
+      "ceilingPercent": 95
+    },
+    "ranking": []
+  },
+  "measurements": [
+    {
+      "accountId": "work-a",
+      "measuredAt": "2026-12-15T13:59:09.000Z",
+      "ageMinutes": 1
+    },
+    {
+      "accountId": "work-b",
+      "measuredAt": "2026-12-15T13:56:00.000Z",
+      "ageMinutes": 4
+    },
+    {
+      "accountId": "work-c",
+      "measuredAt": "2026-12-15T13:56:00.000Z",
+      "ageMinutes": 4
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "wouldUse": "fallback",
+  "sentThrough": "fallback",
+  "failed": false,
+  "delivered": false,
+  "errorCode": "not-delivered"
+}

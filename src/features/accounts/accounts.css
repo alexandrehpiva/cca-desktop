@@ -1,0 +1,181 @@
+/* Ações sobre as contas: troca, cadastro, gerência e primeiro uso */
+
+.accounts-frame {
+  display: grid;
+  gap: var(--space-4);
+}
+.accounts-muted {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.accounts-actions {
+  display: flex;
+  /* Usar esta conta, Priorizar... e Gerenciar ficam na mesma linha; falta de espaço vira 1 coluna de cartões */
+  flex-wrap: nowrap;
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+}
+/* Com três botões, em cartão estreito eles encolhem em vez de passar da borda do cartão */
+.accounts-actions > .ui-button {
+  flex: 0 1 auto;
+  min-width: 0;
+  white-space: nowrap;
+}
+.accounts-notice {
+  display: grid;
+  gap: var(--space-2);
+}
+.accounts-notice__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.accounts-code-line {
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--surface-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+/* Confirmação */
+.accounts-confirm {
+  display: grid;
+  gap: var(--space-3);
+  color: var(--text);
+}
+.accounts-confirm__detail {
+  display: grid;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+}
+.accounts-confirm__detail-label {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+.accounts-confirm__timer {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+}
+.accounts-confirm__timer[data-expired] {
+  color: var(--danger-text);
+  font-weight: 600;
+}
+
+/* Formulários */
+.accounts-form,
+.accounts-manage,
+.accounts-progress {
+  display: grid;
+  gap: var(--space-4);
+  color: var(--text);
+}
+.accounts-form__hint {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.accounts-manage__section {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+}
+.accounts-manage__section + .accounts-manage__section {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+}
+.accounts-manage__hint {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.accounts-code {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+}
+
+/* Andamento do cadastro */
+.accounts-steps {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.accounts-step {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: var(--space-3);
+}
+.accounts-step__state {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.accounts-step[data-state="active"] .accounts-step__label {
+  font-weight: 650;
+}
+.accounts-step[data-state="done"] svg {
+  color: var(--ok-text);
+}
+.accounts-step[data-state="failed"] svg,
+.accounts-step[data-state="failed"] .accounts-step__state {
+  color: var(--danger-text);
+}
+.accounts-step[data-state="pending"] {
+  color: var(--text-muted);
+}
+.accounts-progress__browser {
+  display: grid;
+  gap: var(--space-3);
+  justify-items: start;
+}
+.accounts-progress__note {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+/* Primeiro uso */
+.accounts-first-use {
+  display: grid;
+  gap: var(--space-4);
+  max-width: 40rem;
+}
+.accounts-checks {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.accounts-check {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: var(--space-3);
+  align-items: start;
+}
+.accounts-check[data-state="ok"] svg {
+  color: var(--ok-text);
+}
+.accounts-check[data-state="problem"] svg {
+  color: var(--danger-text);
+}
+.accounts-check__text {
+  display: grid;
+  gap: var(--space-1);
+  justify-items: start;
+}
+.accounts-first-use__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.accounts-confirm__note {
+  font-weight: 600;
+}

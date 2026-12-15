@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "lastTickAt": null,
+  "sinceTickSeconds": null,
+  "silentLimitSeconds": 900,
+  "silent": false,
+  "nextCheckAt": null,
+  "lastMeasuredAt": null
+}

@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "settings": [
+    {
+      "key": "autoSwap",
+      "group": "auto-swap",
+      "kind": "boolean",
+      "description": "Lets cca swap the account of the default login by itself, without you present (the same as cca auto enable / disable). On by default: it swaps when the account in use nears its limit. Turning it off is always allowed.",
+      "default": true,
+      "confirmation": {
+        "requiredFor": [true]
+      }
+    },
+    {
+      "key": "thresholdPercent",
+      "group": "auto-swap",
+      "kind": "number",
+      "description": "Leave the active account when its worst window reaches this percent.",
+      "default": 85,
+      "min": 1,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "minMinutesBetweenSwaps",
+      "group": "auto-swap",
+      "kind": "number",
+      "description": "Least minutes between two automatic swaps (not for a blocked account).",
+      "default": 30,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "preferClass",
+      "group": "auto-swap",
+      "kind": "enum",
+      "description": "The account class to prefer when several fit.",
+      "default": "work",
+      "values": ["work", "personal"],
+      "confirmation": "none"
+    },
+    {
+      "key": "returnMarginPercent",
+      "group": "auto-swap",
+      "kind": "number",
+      "description": "How far below the threshold an account must be to be returned to.",
+      "default": 20,
+      "min": 0,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "moveToFirstReturn",
+      "group": "auto-swap",
+      "kind": "boolean",
+      "description": "When every account is spent, move to the one that returns first.",
+      "default": true,
+      "confirmation": "none"
+    },
+    {
+      "key": "burnExpiring",
+      "group": "auto-swap",
+      "kind": "boolean",
+      "description": "Use up the account whose week is about to reset, ignoring the threshold.",
+      "default": true,
+      "confirmation": "none"
+    },
+    {
+      "key": "unmeasuredSwapRounds",
+      "group": "auto-swap",
+      "kind": "integer",
+      "description": "Runs in a row without measuring the active account before it leaves for a measured one.",
+      "default": 3,
+      "min": 1,
+      "confirmation": "none"
+    },
+    {
+      "key": "nearResetFiveHourMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "a 5 h window reset within this many minutes counts as near: stay on the active account up to the ceiling",
+      "default": 45,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "nearResetWeekHours",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "a weekly reset within this many hours counts as near: stay on the active account up to the ceiling",
+      "default": 15,
+      "min": 5,
+      "confirmation": "none",
+      "max": null,
+      "step": 5
+    },
+    {
+      "key": "nearResetCeilingPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "with a reset near, how far (in %) to stay on the active account",
+      "default": 98,
+      "min": 1,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "minCandidateSlackPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "minimum headroom (in %) for an account to be a destination",
+      "default": 5,
+      "min": 0,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "projectionHorizonMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "horizon (min) of the active account's usage projection",
+      "default": 10,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "projectionLookbackMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "how much of the history (min) goes into the usage pace",
+      "default": 30,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "harvestWeekHours",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "another account's week resetting within this many hours makes it worth harvesting its leftover first",
+      "default": 15,
+      "min": 5,
+      "confirmation": "none",
+      "max": null,
+      "step": 5
+    },
+    {
+      "key": "harvestMinSlackPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "minimum leftover (in %) of the week about to reset for the harvest to be worth it",
+      "default": 5,
+      "min": 0,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "ceilingPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "any window of the active account at or above this (in %) is an immediate exit, whatever the threshold",
+      "default": 97,
+      "min": 1,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "safetyMarginPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "the projection leaves when it reaches 100 minus this margin (in %) inside the horizon",
+      "default": 3,
+      "min": 0,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "projectionShortMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "recent window (min) whose usage slope counts as the short-term rate",
+      "default": 5,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "projectionMinSpanMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "shortest span (min) a usage rate is measured over; closer points are not trusted",
+      "default": 2,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "projectionSafetyFactor",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "multiplier on the measured usage rate, for agents that start between measurements (1 = none)",
+      "default": 1.25,
+      "min": 1,
+      "confirmation": "none"
+    },
+    {
+      "key": "checkMinSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "shortest wait between checks while usage is high or near an exit",
+      "default": 10,
+      "min": 5,
+      "confirmation": "none"
+    },
+    {
+      "key": "checkMaxSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "longest wait between checks while the account is idle",
+      "default": 300,
+      "min": 5,
+      "confirmation": "none"
+    },
+    {
+      "key": "measureLatencySeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "how long one measurement of the active account takes, at most: the floor of the check interval and the lead of the projection",
+      "default": 30,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "inactiveMeasureSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "accounts other than the active one are measured for real only when their numbers are older than this (s); the rest of the time the cache answers",
+      "default": 240,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "minDestinationGainPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "a destination above the threshold must be at least this many points lighter than the active account (stops ping-pong)",
+      "default": 5,
+      "min": 0,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "emergencySlackPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "headroom (in %) a destination needs when the active account is blocked, at 99% or about to overflow",
+      "default": 1,
+      "min": 0,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "weekPerFiveHourPoint",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "effective slack: week points that one 5 h point costs (learned per account from the history when it is long enough)",
+      "default": 0.15,
+      "min": 0.001,
+      "confirmation": "none"
+    },
+    {
+      "key": "fiveHourRenewalMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "effective slack: a 5 h window resetting within this many minutes counts as renewed",
+      "default": 30,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "minMeasureSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "minimum time between two real measurements (a due check closer than this reuses the cache)",
+      "default": 5,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "unknownLoadPercentPerMinute",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "pace (points per minute of the candidate's 5 h window) assumed for a destination when no load is known and sessions are open (0 = no floor)",
+      "default": 1,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "swapPersistMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "an urgent swap keeps retrying for this long (min) before it is left to the next run (0 = few attempts only)",
+      "default": 5,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "swapRetryInitialMs",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "first wait (ms) between attempts of a persistent swap; it grows by half each time",
+      "default": 2000,
+      "min": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "swapRetryMaxMs",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "longest wait (ms) between attempts of a persistent swap",
+      "default": 5000,
+      "min": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "urgentRecentWriteMs",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "recent-write window (ms) of an urgent swap (the strict 10 s window stays for the others)",
+      "default": 2000,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "runLockWaitSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "how long (s) a run that lost the single-flight lock waits for the run that holds it",
+      "default": 30,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "swapSlowNotifySeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "an urgent swap that needed at least this many seconds is mentioned in the notification",
+      "default": 30,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "wake.mode",
+      "group": "wake",
+      "kind": "enum",
+      "description": "What to do with sessions a limit stopped, after a swap: nothing, notify, or resume them.",
+      "default": "notify",
+      "values": ["off", "notify", "resume"],
+      "confirmation": {
+        "requiredFor": ["resume"]
+      }
+    },
+    {
+      "key": "wake.prompt",
+      "group": "wake",
+      "kind": "text",
+      "description": "The message sent to a resumed session.",
+      "default": "continue",
+      "confirmation": "required"
+    },
+    {
+      "key": "wake.maxSessions",
+      "group": "wake",
+      "kind": "integer",
+      "description": "Sessions handled by one wake run.",
+      "default": 5,
+      "min": 1,
+      "max": 50,
+      "confirmation": "none"
+    },
+    {
+      "key": "notify.channel",
+      "group": "notifications",
+      "kind": "enum",
+      "description": "Which channel notifications prefer: auto, whatsapp, os or none.",
+      "default": "auto",
+      "values": ["auto", "whatsapp", "os", "none"],
+      "confirmation": "none"
+    },
+    {
+      "key": "notify.kinds.swap",
+      "group": "notifications",
+      "kind": "boolean",
+      "description": "Tell me about a swap that happened.",
+      "default": true,
+      "confirmation": "none"
+    },
+    {
+      "key": "notify.kinds.refusal",
+      "group": "notifications",
+      "kind": "boolean",
+      "description": "Tell me about a swap that did not happen.",
+      "default": true,
+      "confirmation": "none"
+    },
+    {
+      "key": "notify.kinds.guardPause",
+      "group": "notifications",
+      "kind": "boolean",
+      "description": "Tell me when the guard pauses or resumes auto-swap.",
+      "default": true,
+      "confirmation": "none"
+    },
+    {
+      "key": "notify.kinds.alarm",
+      "group": "notifications",
+      "kind": "boolean",
+      "description": "Tell me about an alarm (measuring keeps failing, a monitor stopped).",
+      "default": true,
+      "confirmation": "none"
+    },
+    {
+      "key": "notify.dialogTimeoutSeconds",
+      "group": "notifications",
+      "kind": "integer",
+      "description": "How long a desktop dialog waits for an answer, in seconds.",
+      "default": 60,
+      "min": 5,
+      "max": 600,
+      "confirmation": "none"
+    },
+    {
+      "key": "notify.command",
+      "group": "notifications",
+      "kind": "command",
+      "description": "A program of yours that receives every notice (the text arrives on its standard input), instead of WhatsApp and the system notification. Used only while the notification channel is automatic. Clear it to go back to them.",
+      "default": null,
+      "confirmation": {
+        "requiredUnless": [null]
+      }
+    },
+    {
+      "key": "weekExpiryEnabled",
+      "group": "smart-swap",
+      "kind": "boolean",
+      "description": "Use a week that is about to renew: burn the active account and harvest another one. With it off, the week windows are not used.",
+      "default": true,
+      "confirmation": "none"
+    },
+    {
+      "key": "autoMode",
+      "group": "auto-swap",
+      "kind": "enum",
+      "description": "How the slot moves when nothing forces a swap.",
+      "default": "default",
+      "values": ["default", "balance"],
+      "confirmation": "none"
+    },
+    {
+      "key": "notifyOnly",
+      "group": "auto-swap",
+      "kind": "boolean",
+      "description": "Decide as always, but send the notice of what would be swapped instead of swapping.",
+      "default": false,
+      "confirmation": "none"
+    },
+    {
+      "key": "respectManualMinutes",
+      "group": "auto-swap",
+      "kind": "integer",
+      "description": "After a manual swap, do not undo it for this many minutes, except when the account blocks. 0 is off.",
+      "default": 0,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "balance.spreadPoints",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "Pressure difference between the active and the lightest account that moves the slot.",
+      "default": 25,
+      "min": 1,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "balance.floorPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "Pressure below which the active account is never balanced away.",
+      "default": 15,
+      "min": 0,
+      "max": 100,
+      "confirmation": "none"
+    },
+    {
+      "key": "balance.weekWeight",
+      "group": "smart-swap",
+      "kind": "number",
+      "description": "Weight of the weekly use in the pressure.",
+      "default": 1.5,
+      "min": 0,
+      "confirmation": "none"
+    },
+    {
+      "key": "minRunwayMinutes",
+      "group": "smart-swap",
+      "kind": "integer",
+      "description": "A destination that would run out sooner under the current load is passed over.",
+      "default": 15,
+      "min": 0,
+      "confirmation": "none"
+    }
+  ]
+}

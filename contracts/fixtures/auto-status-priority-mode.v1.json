@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "lastTickAt": "2026-12-15T14:00:00.000Z",
+  "sinceTickSeconds": 60,
+  "silentLimitSeconds": 900,
+  "silent": false,
+  "nextCheckAt": "2026-12-15T14:00:38.000Z",
+  "lastMeasuredAt": "2026-12-15T13:59:09.000Z",
+  "mode": "priority",
+  "lastDecision": {
+    "at": "2026-12-15T14:02:15.000Z",
+    "action": "keep",
+    "reason": "priority-hold",
+    "from": "work-b",
+    "to": null,
+    "message": "Priority of Work B is running; keeping it in the slot.",
+    "rejected": []
+  },
+  "weekExpiry": {
+    "enabled": false,
+    "harvestWeekHours": 20,
+    "nearResetWeekHours": 15
+  },
+  "priority": {
+    "accountId": "work-b",
+    "label": "Work B",
+    "startedAt": "2026-12-15T14:02:11.000Z",
+    "until": "2026-12-15T19:02:11.000Z",
+    "remainingSeconds": 13271,
+    "stopAtPercent": 100,
+    "phase": "holding",
+    "phaseSince": "2026-12-15T14:02:15.000Z",
+    "waiting": null,
+    "relayingTo": null,
+    "returnAt": null,
+    "origin": "app"
+  },
+  "notices": []
+}

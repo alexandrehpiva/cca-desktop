@@ -1,0 +1,11 @@
+[
+  {
+    "kind": "confirm-required",
+    "requestId": 1,
+    "method": "button",
+    "action": "swap",
+    "summary": "Switch to the account Work B",
+    "timeoutSeconds": 120
+  },
+  { "kind": "confirmed" }
+]

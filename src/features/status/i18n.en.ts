@@ -1,0 +1,106 @@
+export const statusEn = {
+  summary: {
+    count_one: "{count} account",
+    count_other: "{count} accounts",
+    updated: "Updated {age}",
+    updatedNow: "Updated just now",
+  },
+  measure: {
+    now: "Measure now",
+    measuring: "Measuring...",
+    measuringHint: "Reading the current usage of every account. You can keep using the app.",
+    failed: "Could not measure now",
+    failedBody: "The numbers on screen are from the last reading. Try again in a moment.",
+    dismiss: "Dismiss",
+  },
+  account: {
+    inUse: "In use",
+    inUseMark: "Account in use",
+    excludedFromAuto: "Left out of automatic swaps",
+    classWork: "Work",
+    classPersonal: "Personal",
+    fiveHours: "5 hours",
+    weekCaption: "7 d",
+    fiveHoursShort: "5 h",
+    week: "Week",
+    renews: "Renews {when}",
+    renewed: "Renewed {when}",
+    measuredAgo: "Measured {age}",
+    measureStale: "This reading may be out of date.",
+    blockedUntil: "Blocked until {when}",
+    blockedNoTime: "Blocked",
+  },
+  states: {
+    available: "Available",
+    blocked: "Blocked",
+    unmeasured: "Not measured",
+    noLogin: "Signed out",
+    identityMismatch: "Different identity",
+  },
+  help: {
+    unmeasured: "There is no reading for this account yet. Use Measure now to read its usage.",
+    blocked: "This account reached a limit. Wait for the renewal or use another account.",
+    noLogin: "This account is not signed in. Sign in to it again to measure and use it.",
+    identityMismatch:
+      "This account is signed in with a different user than the one registered. Sign in again with the right user.",
+  },
+  list: {
+    heading: "Accounts",
+    none: "No account in use",
+  },
+  empty: {
+    title: "No accounts yet",
+    body: "Once you add Claude Code accounts, they show up here with how much of each limit is used.",
+  },
+  loading: "Reading your accounts",
+  errors: {
+    title: "Could not read your accounts",
+    "cca-not-installed": "The cca tool was not found on this computer. Install it and open the app again.",
+    "cca-version-unsupported": "The installed cca is older than this app needs. Update it and try again.",
+    "environment-unavailable": "The place where cca runs is not available right now. Check it and try again.",
+    "timed-out": "Reading the accounts took too long. Try again.",
+    cancelled: "The reading was cancelled.",
+    "command-failed": "cca could not read the accounts. Try again in a moment.",
+    "bad-output": "The answer from cca was not understood. Update cca and try again.",
+    retry: "Try again",
+  },
+  startup: {
+    heading: "Startup",
+    label: "Open when the computer starts",
+    hint: "The app starts quietly in the menu bar or tray, without opening the window.",
+    unavailable: "This option is not available here.",
+    failed: "Could not change this option. Nothing was changed.",
+  },
+  capacity: {
+    heading: "Total usage of the accounts",
+    intro:
+      "How much is still free in each window (free = 100% minus used) and how much you can still spend on each account.",
+    columns: {
+      account: "Account",
+      fiveHoursUsed: "5 h used",
+      weekUsed: "Week used",
+      fiveHoursFree: "5 h free",
+      weekFree: "Week free",
+      spare: "Account spare",
+    },
+    total: "Total",
+    exhausted: "Window used up",
+    noNumber: "No number",
+    counted_one: "Total calculated from {counted} of {count} account.",
+    counted_other: "Total calculated from {counted} of {count} accounts.",
+    noneCounted: "No account has a reading yet, so there is no total.",
+    howTo:
+      "Account spare is how much you can still spend on it before automatic swap moves away from it. It follows the window that runs out first, the 5-hour one or the week, and a window that renews soon counts as already renewed. The total is the average of the spare of the accounts counted. Accounts without a reading show their status and are left out.",
+    estimated:
+      "The installed version does not report the spare worked out by automatic swap yet, so the fullest window is used here (the smaller of the two free values).",
+  },
+  panel: {
+    title: "Accounts",
+    openFull: "Open the full window",
+    openFailed: "Could not open the window.",
+    others: "All accounts",
+    weekShort: "Week",
+  },
+};
+
+export type StatusMessages = typeof statusEn;

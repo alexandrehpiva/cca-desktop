@@ -1,0 +1,23 @@
+pre-commit:
+  parallel: true
+  commands:
+    biome:
+      glob: "*.{ts,tsx,js,mjs,json,css,html,md}"
+      run: pnpm biome check --no-errors-on-unmatched {staged_files}
+    rustfmt:
+      glob: "*.rs"
+      run: pnpm rust:fmt
+    text:
+      run: pnpm text
+    secrets:
+      run: gitleaks git --staged --no-banner --redact
+commit-msg:
+  commands:
+    conventional:
+      run: pnpm commitlint --edit {1}
+    no-signature:
+      run: node scripts/check-commit-msg.mjs {1}
+pre-push:
+  commands:
+    verify:
+      run: pnpm lint && pnpm typecheck && pnpm test && pnpm rust:lint && pnpm rust:test

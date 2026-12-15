@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "active": false,
+  "priority": null,
+  "lastEnd": {
+    "accountId": "work-b",
+    "at": "2026-12-15T13:00:00.000Z",
+    "reason": "manual-swap"
+  },
+  "expiringElsewhere": null
+}

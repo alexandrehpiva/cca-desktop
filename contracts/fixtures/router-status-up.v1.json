@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "up": true,
+  "port": 20992,
+  "startedAt": "2026-12-14T07:00:00.000Z",
+  "lastDecision": {
+    "at": "2026-12-14T09:01:00.000Z",
+    "route": "anthropic",
+    "reason": "default",
+    "path": "/v1/messages"
+  },
+  "scheduled": true,
+  "installedInSettings": true,
+  "settingsPointsToRouter": true
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "active": true,
+  "priority": {
+    "accountId": "work-b",
+    "label": "Work B",
+    "startedAt": "2026-12-15T14:02:11.000Z",
+    "until": "2026-12-15T19:02:11.000Z",
+    "remainingSeconds": 7000,
+    "stopAtPercent": 100,
+    "phase": "relaying",
+    "phaseSince": "2026-12-15T15:10:00.000Z",
+    "waiting": null,
+    "relayingTo": "work-a",
+    "returnAt": "2026-12-15T16:30:00.000Z",
+    "origin": "app"
+  },
+  "lastEnd": {
+    "accountId": "work-c",
+    "at": "2026-12-14T20:00:00.000Z",
+    "reason": "expired"
+  },
+  "expiringElsewhere": {
+    "accountId": "work-d",
+    "weekLeftPercent": 40,
+    "resetsAt": "2026-12-15T23:00:00.000Z"
+  }
+}

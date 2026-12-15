@@ -1,0 +1,3 @@
+{"nonce":"LSnxDJ5QS1GzTR1VLu1qHg","method":"button","action":"auto-swap-enable","summary":"Allow cca to swap your Claude Code account by itself, without you present, when an account is close to its limit.","expiresAt":"2026-12-14T15:16:55.307Z","timeoutSeconds":120,"version":1,"event":"confirm-required","at":"2026-12-14T15:14:55.308Z"}
+{"method":"button","version":1,"event":"confirmed","at":"2026-12-14T15:14:55.310Z"}
+{"result":{"version":1,"key":"autoSwap","value":true,"previous":false,"changed":true},"version":1,"event":"result","at":"2026-12-14T15:14:55.312Z"}

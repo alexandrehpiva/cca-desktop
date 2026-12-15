@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "verified": {
+    "2.4.1": {
+      "at": "2026-12-14T08:00:00.000Z",
+      "ok": true,
+      "source": "path",
+      "failure": null,
+      "diagnostic": null
+    }
+  },
+  "paused": null,
+  "lastCheck": {
+    "at": "2026-12-14T08:00:00.000Z",
+    "ok": true,
+    "versions": ["2.4.1"]
+  },
+  "notified": [],
+  "healed": [],
+  "router": {
+    "at": "2026-12-14T08:00:00.000Z",
+    "ok": true,
+    "detail": "up on port 20992"
+  },
+  "watchdog": {
+    "at": "2026-12-14T09:05:00.000Z",
+    "verdict": "stopped",
+    "incidentKey": "stopped|2026-12-14T08:50:00.000Z",
+    "restarts": 1,
+    "alerted": ["detected"]
+  }
+}

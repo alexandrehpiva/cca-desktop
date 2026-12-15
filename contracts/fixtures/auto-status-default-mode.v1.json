@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "lastTickAt": "2026-12-15T14:00:00.000Z",
+  "sinceTickSeconds": 60,
+  "silentLimitSeconds": 900,
+  "silent": false,
+  "nextCheckAt": "2026-12-15T14:00:38.000Z",
+  "lastMeasuredAt": "2026-12-15T13:59:09.000Z",
+  "mode": "default",
+  "lastDecision": {
+    "at": "2026-12-15T14:00:03.000Z",
+    "action": "swap",
+    "reason": "exit-threshold",
+    "from": "work-a",
+    "to": "work-b",
+    "message": "Work A reached the threshold; going to Work B.",
+    "rejected": [
+      {
+        "accountId": "work-d",
+        "reason": "below-min-slack"
+      }
+    ]
+  },
+  "weekExpiry": {
+    "enabled": true,
+    "harvestWeekHours": 15,
+    "nearResetWeekHours": 15
+  },
+  "priority": null,
+  "notices": [
+    {
+      "code": "week-window-migrated",
+      "at": "2026-12-15T09:00:00.000Z",
+      "message": "The week windows were 12 hours and are now 15 hours."
+    }
+  ]
+}

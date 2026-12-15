@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "defaultAllowed": {
+    "classes": ["work", "personal"],
+    "ids": []
+  },
+  "folderRules": [
+    {
+      "glob": "~/projects/client-a/**",
+      "allowed": {
+        "classes": ["work"],
+        "ids": []
+      },
+      "note": "Client folders only accept work accounts."
+    },
+    {
+      "glob": "~/lab/**",
+      "allowed": {
+        "classes": [],
+        "ids": ["personal"]
+      }
+    }
+  ],
+  "isProposal": false
+}

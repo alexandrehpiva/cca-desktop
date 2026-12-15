@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "lastTickAt": "2026-12-14T09:00:00.000Z",
+  "sinceTickSeconds": 60,
+  "silentLimitSeconds": 900,
+  "silent": false,
+  "nextCheckAt": "2026-12-14T09:03:00.000Z",
+  "lastMeasuredAt": "2026-12-14T08:59:00.000Z"
+}

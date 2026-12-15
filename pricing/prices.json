@@ -1,0 +1,183 @@
+{
+  "version": "2026-12-14",
+  "retrievedAt": "2026-12-14",
+  "currency": "USD",
+  "sources": [
+    {
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "accessedAt": "2026-12-14",
+      "covers": "Per-model prices, cache multipliers, fast mode, US-only inference and web search (Model pricing, Prompt caching, Data residency, Fast mode and Web search sections)."
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "accessedAt": "2026-12-14",
+      "covers": "Claude API model IDs."
+    }
+  ],
+  "multipliers": {
+    "cacheWrite5m": 1.25,
+    "cacheWrite1h": 2,
+    "cacheRead": 0.1,
+    "usInference": 1.1
+  },
+  "webSearchPerThousandRequests": 10,
+  "models": [
+    {
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "inputPerMTok": 8,
+      "outputPerMTok": 40,
+      "usInference": true,
+      "cacheReadMultiplier": 0.025,
+      "fast": {
+        "inputPerMTok": 16,
+        "outputPerMTok": 80
+      }
+    },
+    {
+      "id": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "inputPerMTok": 10,
+      "outputPerMTok": 50,
+      "usInference": true,
+      "cacheReadMultiplier": 0.025
+    },
+    {
+      "id": "claude-fable-5",
+      "name": "Claude Fable 5",
+      "inputPerMTok": 10,
+      "outputPerMTok": 50,
+      "usInference": true
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "inputPerMTok": 4,
+      "outputPerMTok": 20,
+      "usInference": true,
+      "cacheReadMultiplier": 0.05,
+      "fast": {
+        "inputPerMTok": 8,
+        "outputPerMTok": 40
+      }
+    },
+    {
+      "id": "claude-opus-5",
+      "name": "Claude Opus 5",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "usInference": true,
+      "fast": {
+        "inputPerMTok": 10,
+        "outputPerMTok": 50
+      }
+    },
+    {
+      "id": "claude-opus-4-8",
+      "name": "Claude Opus 4.8",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "usInference": true
+    },
+    {
+      "id": "claude-opus-4-7",
+      "name": "Claude Opus 4.7",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "usInference": true
+    },
+    {
+      "id": "claude-opus-4-6",
+      "name": "Claude Opus 4.6",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "usInference": true
+    },
+    {
+      "id": "claude-opus-4-5",
+      "name": "Claude Opus 4.5",
+      "inputPerMTok": 5,
+      "outputPerMTok": 25,
+      "usInference": false
+    },
+    {
+      "id": "claude-opus-4-1",
+      "name": "Claude Opus 4.1",
+      "inputPerMTok": 15,
+      "outputPerMTok": 75,
+      "usInference": false
+    },
+    {
+      "id": "claude-opus-4",
+      "name": "Claude Opus 4",
+      "inputPerMTok": 15,
+      "outputPerMTok": 75,
+      "usInference": false
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "usInference": true,
+      "cacheReadMultiplier": 0.05
+    },
+    {
+      "id": "claude-sonnet-5",
+      "name": "Claude Sonnet 5",
+      "inputPerMTok": 2,
+      "outputPerMTok": 10,
+      "usInference": true
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "name": "Claude Sonnet 4.6",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "usInference": true
+    },
+    {
+      "id": "claude-sonnet-4-5",
+      "name": "Claude Sonnet 4.5",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "usInference": false
+    },
+    {
+      "id": "claude-sonnet-4",
+      "name": "Claude Sonnet 4",
+      "inputPerMTok": 3,
+      "outputPerMTok": 15,
+      "usInference": false
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "name": "Claude Haiku 4.5",
+      "inputPerMTok": 1,
+      "outputPerMTok": 5,
+      "usInference": false
+    }
+  ],
+  "unpriced": [
+    {
+      "model": "claude-haiku-5-5",
+      "reason": "The price depends on the prompt size of each request (up to 100,000 tokens or over); the daily totals cannot tell which.",
+      "kind": "prompt-size"
+    },
+    {
+      "model": "claude-mythos-5-2",
+      "reason": "Limited availability; [não confirmado] the model ID written by Claude Code.",
+      "kind": "unconfirmed"
+    },
+    {
+      "model": "claude-mythos-5-1",
+      "reason": "Limited availability; [não confirmado] the model ID written by Claude Code.",
+      "kind": "unconfirmed"
+    },
+    {
+      "model": "claude-mythos-5",
+      "reason": "Limited availability; [não confirmado] the model ID written by Claude Code.",
+      "kind": "unconfirmed"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "cca": "0.6.0",
+  "protocol": 1,
+  "features": [
+    "usage-tokens",
+    "error-json",
+    "swap-json",
+    "app-confirm",
+    "account-events",
+    "account-manage",
+    "settings-json",
+    "scheduler-json",
+    "auto-explain",
+    "week-expiry",
+    "auto-modes",
+    "priority"
+  ]
+}

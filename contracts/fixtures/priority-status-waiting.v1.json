@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "active": true,
+  "priority": {
+    "accountId": "work-b",
+    "label": "Work B",
+    "startedAt": "2026-12-15T14:02:11.000Z",
+    "until": "2026-12-15T19:02:11.000Z",
+    "remainingSeconds": 13271,
+    "stopAtPercent": 100,
+    "phase": "waiting",
+    "phaseSince": "2026-12-15T14:02:15.000Z",
+    "waiting": {
+      "kind": "folder",
+      "detail": "a session is open in a folder that Work B may not use"
+    },
+    "relayingTo": null,
+    "returnAt": null,
+    "origin": "app"
+  },
+  "lastEnd": {
+    "accountId": "work-c",
+    "at": "2026-12-14T20:00:00.000Z",
+    "reason": "expired"
+  },
+  "expiringElsewhere": {
+    "accountId": "work-d",
+    "weekLeftPercent": 40,
+    "resetsAt": "2026-12-15T23:00:00.000Z"
+  }
+}

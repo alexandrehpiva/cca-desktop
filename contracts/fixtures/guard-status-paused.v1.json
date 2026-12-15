@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "verified": {
+    "2.4.1": {
+      "at": "2026-12-14T08:00:00.000Z",
+      "ok": true,
+      "source": "path",
+      "failure": null,
+      "diagnostic": null
+    },
+    "2.4.2": {
+      "at": "2026-12-14T09:00:00.000Z",
+      "ok": false,
+      "source": "extension",
+      "failure": "mark-missing",
+      "diagnostic": "missing marks: swap-lock"
+    }
+  },
+  "paused": {
+    "at": "2026-12-14T09:00:00.000Z",
+    "version": "2.4.2",
+    "reason": "mark-missing",
+    "detail": "Claude Code 2.4.2 no longer has the marks cca relies on."
+  },
+  "lastCheck": {
+    "at": "2026-12-14T09:00:00.000Z",
+    "ok": false,
+    "versions": ["2.4.1", "2.4.2"]
+  },
+  "notified": [],
+  "healed": [],
+  "watchdog": {
+    "at": "2026-12-14T09:05:00.000Z",
+    "verdict": "healthy",
+    "incidentKey": null,
+    "restarts": 0,
+    "alerted": []
+  }
+}

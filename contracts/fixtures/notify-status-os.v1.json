@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "settings": {
+    "command": null,
+    "channel": "os",
+    "kinds": {
+      "swap": true,
+      "refusal": true,
+      "guardPause": true,
+      "alarm": true
+    },
+    "dialogTimeoutSeconds": 60
+  },
+  "whatsapp": "skipped",
+  "os": {
+    "platform": "macos",
+    "notification": {
+      "available": true,
+      "program": "/usr/bin/osascript",
+      "detail": "found"
+    },
+    "dialog": {
+      "available": true,
+      "program": "/usr/bin/osascript",
+      "detail": "found"
+    }
+  },
+  "osSkippedBecause": null,
+  "wouldUse": "os"
+}

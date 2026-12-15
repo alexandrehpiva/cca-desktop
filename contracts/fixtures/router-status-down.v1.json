@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "up": false,
+  "port": 20992,
+  "startedAt": null,
+  "lastDecision": null,
+  "scheduled": true,
+  "installedInSettings": true,
+  "settingsPointsToRouter": true
+}

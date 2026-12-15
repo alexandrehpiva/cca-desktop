@@ -1,0 +1,311 @@
+[
+  {
+    "version": 1,
+    "id": "20261214T090000.000Z-01",
+    "kind": "swap",
+    "from": "work-a",
+    "to": "work-b",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-14T09:00:00.000Z",
+    "finishedAt": "2026-12-14T09:00:02.000Z",
+    "outcome": "committed",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-14T09:00:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-14T09:00:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "origin": "scheduled",
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261214T101500.000Z-01",
+    "kind": "swap",
+    "from": "work-b",
+    "to": "personal",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-14T10:15:00.000Z",
+    "finishedAt": "2026-12-14T10:15:02.000Z",
+    "outcome": "committed",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-14T10:15:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-14T10:15:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "origin": "limit-hook",
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261214T111000.000Z-01",
+    "kind": "swap",
+    "from": "personal",
+    "to": "work-a",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-14T11:10:00.000Z",
+    "finishedAt": "2026-12-14T11:10:02.000Z",
+    "outcome": "refused",
+    "reason": "A session wrote the login 3 seconds ago",
+    "failedStep": "recent-write",
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-14T11:10:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-14T11:10:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "origin": "manual-swap",
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261214T112000.000Z-01",
+    "kind": "swap",
+    "from": "personal",
+    "to": "work-a",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-14T11:20:00.000Z",
+    "finishedAt": "2026-12-14T11:20:02.000Z",
+    "outcome": "committed",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-14T11:20:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-14T11:20:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": "20261214T112500.000Z-01",
+    "origin": "app",
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261214T112500.000Z-01",
+    "kind": "undo",
+    "from": "work-a",
+    "to": "personal",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-14T11:25:00.000Z",
+    "finishedAt": "2026-12-14T11:25:02.000Z",
+    "outcome": "restored",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-14T11:25:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-14T11:25:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": "20261214T112000.000Z-01",
+    "undoneBy": null,
+    "origin": "app",
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261213T181000.000Z-01",
+    "kind": "swap",
+    "from": "work-a",
+    "to": "work-b",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-13T18:10:00.000Z",
+    "finishedAt": "2026-12-13T18:10:02.000Z",
+    "outcome": "rolled_back",
+    "reason": "The new login could not be verified",
+    "failedStep": "verify",
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-13T18:10:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-13T18:10:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "origin": "manual-auto",
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261213T150000.000Z-01",
+    "kind": "swap",
+    "from": "work-b",
+    "to": "work-a",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-13T15:00:00.000Z",
+    "finishedAt": "2026-12-13T15:00:02.000Z",
+    "outcome": "committed",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-13T15:00:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-13T15:00:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "origin": "agent",
+    "requestedBy": "assistant"
+  },
+  {
+    "version": 1,
+    "id": "20261212T080000.000Z-01",
+    "kind": "swap",
+    "from": "personal",
+    "to": "work-b",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-12T08:00:00.000Z",
+    "finishedAt": "2026-12-12T08:00:02.000Z",
+    "outcome": "committed",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-12T08:00:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-12T08:00:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "origin": "external",
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261210T120000.000Z-01",
+    "kind": "swap",
+    "from": "work-a",
+    "to": "personal",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-10T12:00:00.000Z",
+    "finishedAt": "2026-12-10T12:00:02.000Z",
+    "outcome": "committed",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-10T12:00:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-10T12:00:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "requestedBy": null
+  },
+  {
+    "version": 1,
+    "id": "20261210T130000.000Z-01",
+    "kind": "swap",
+    "from": "personal",
+    "to": "personal",
+    "fromHash": "0a1b2c",
+    "toHash": "3d4e5f",
+    "startedAt": "2026-12-10T13:00:00.000Z",
+    "finishedAt": "2026-12-10T13:00:02.000Z",
+    "outcome": "noop",
+    "reason": null,
+    "failedStep": null,
+    "steps": [
+      {
+        "step": "lock",
+        "status": "started",
+        "at": "2026-12-10T13:00:00.000Z"
+      },
+      {
+        "step": "lock",
+        "status": "done",
+        "at": "2026-12-10T13:00:00.000Z"
+      }
+    ],
+    "backupService": null,
+    "undoOf": null,
+    "undoneBy": null,
+    "origin": "manual-swap",
+    "requestedBy": null
+  }
+]

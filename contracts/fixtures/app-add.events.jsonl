@@ -1,0 +1,10 @@
+{"version":1,"event":"confirm-required","at":"2026-01-10T12:00:00.000Z","nonce":"Zr3Nonce-9fixture","method":"button","action":"account-add","summary":"Add the account \"Personal B\" (personal-b): you will sign in twice in the browser, once to store it and once to measure its usage.","expiresAt":"2026-01-10T12:02:00.000Z","timeoutSeconds":120}
+{"version":1,"event":"confirmed","at":"2026-01-10T12:00:03.000Z","method":"button"}
+{"version":1,"event":"started","at":"2026-01-10T12:00:03.100Z","id":"personal-b","label":"Personal B","class":"personal","replace":false,"steps":["vault-login","measurement-login"]}
+{"version":1,"event":"browser-url","at":"2026-01-10T12:00:03.200Z","purpose":"vault","url":"https://login.example.com/oauth/authorize?state=fixture-1"}
+{"version":1,"event":"code-required","at":"2026-01-10T12:00:04.000Z","purpose":"vault","optional":true}
+{"version":1,"event":"code-received","at":"2026-01-10T12:00:20.000Z","purpose":"vault"}
+{"version":1,"event":"measurement-login","at":"2026-01-10T12:00:25.000Z","state":"started"}
+{"version":1,"event":"browser-url","at":"2026-01-10T12:00:25.100Z","purpose":"measurement","url":"https://login.example.com/oauth/authorize?state=fixture-2"}
+{"version":1,"event":"stored","at":"2026-01-10T12:00:40.000Z","id":"personal-b","label":"Personal B","class":"personal","accountHash":"3c4d5e","measurementId":"personal-b-measure","replaced":false}
+{"version":1,"event":"result","at":"2026-01-10T12:00:40.100Z","result":{"version":1,"id":"personal-b","label":"Personal B","class":"personal","accountHash":"3c4d5e","measurementId":"personal-b-measure","replaced":false}}

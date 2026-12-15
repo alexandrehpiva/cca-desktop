@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "settings": [
+    {
+      "key": "autoSwap",
+      "group": "auto-swap",
+      "kind": "boolean",
+      "value": false,
+      "default": false,
+      "isDefault": true
+    },
+    {
+      "key": "thresholdPercent",
+      "group": "auto-swap",
+      "kind": "number",
+      "value": 85,
+      "default": 85,
+      "isDefault": true
+    },
+    {
+      "key": "minMinutesBetweenSwaps",
+      "group": "auto-swap",
+      "kind": "number",
+      "value": 30,
+      "default": 30,
+      "isDefault": true
+    },
+    {
+      "key": "preferClass",
+      "group": "auto-swap",
+      "kind": "enum",
+      "value": "work",
+      "default": "work",
+      "isDefault": true
+    },
+    {
+      "key": "returnMarginPercent",
+      "group": "auto-swap",
+      "kind": "number",
+      "value": 20,
+      "default": 20,
+      "isDefault": true
+    },
+    {
+      "key": "moveToFirstReturn",
+      "group": "auto-swap",
+      "kind": "boolean",
+      "value": true,
+      "default": true,
+      "isDefault": true
+    },
+    {
+      "key": "burnExpiring",
+      "group": "auto-swap",
+      "kind": "boolean",
+      "value": true,
+      "default": true,
+      "isDefault": true
+    },
+    {
+      "key": "unmeasuredSwapRounds",
+      "group": "auto-swap",
+      "kind": "integer",
+      "value": 3,
+      "default": 3,
+      "isDefault": true
+    },
+    {
+      "key": "nearResetFiveHourMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 45,
+      "default": 45,
+      "isDefault": true
+    },
+    {
+      "key": "nearResetWeekHours",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 12,
+      "default": 12,
+      "isDefault": true
+    },
+    {
+      "key": "nearResetCeilingPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 98,
+      "default": 98,
+      "isDefault": true
+    },
+    {
+      "key": "minCandidateSlackPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 5,
+      "default": 5,
+      "isDefault": true
+    },
+    {
+      "key": "projectionHorizonMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 10,
+      "default": 10,
+      "isDefault": true
+    },
+    {
+      "key": "projectionLookbackMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 30,
+      "default": 30,
+      "isDefault": true
+    },
+    {
+      "key": "harvestWeekHours",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 12,
+      "default": 12,
+      "isDefault": true
+    },
+    {
+      "key": "harvestMinSlackPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 5,
+      "default": 5,
+      "isDefault": true
+    },
+    {
+      "key": "ceilingPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 97,
+      "default": 97,
+      "isDefault": true
+    },
+    {
+      "key": "safetyMarginPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 3,
+      "default": 3,
+      "isDefault": true
+    },
+    {
+      "key": "projectionShortMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 5,
+      "default": 5,
+      "isDefault": true
+    },
+    {
+      "key": "projectionMinSpanMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 2,
+      "default": 2,
+      "isDefault": true
+    },
+    {
+      "key": "projectionSafetyFactor",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 1.25,
+      "default": 1.25,
+      "isDefault": true
+    },
+    {
+      "key": "checkMinSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 10,
+      "default": 10,
+      "isDefault": true
+    },
+    {
+      "key": "checkMaxSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 300,
+      "default": 300,
+      "isDefault": true
+    },
+    {
+      "key": "measureLatencySeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 30,
+      "default": 30,
+      "isDefault": true
+    },
+    {
+      "key": "inactiveMeasureSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 240,
+      "default": 240,
+      "isDefault": true
+    },
+    {
+      "key": "minDestinationGainPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 5,
+      "default": 5,
+      "isDefault": true
+    },
+    {
+      "key": "emergencySlackPercent",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "isDefault": true
+    },
+    {
+      "key": "weekPerFiveHourPoint",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 0.15,
+      "default": 0.15,
+      "isDefault": true
+    },
+    {
+      "key": "fiveHourRenewalMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 30,
+      "default": 30,
+      "isDefault": true
+    },
+    {
+      "key": "minMeasureSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 5,
+      "default": 5,
+      "isDefault": true
+    },
+    {
+      "key": "unknownLoadPercentPerMinute",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 1,
+      "default": 1,
+      "isDefault": true
+    },
+    {
+      "key": "swapPersistMinutes",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 5,
+      "default": 5,
+      "isDefault": true
+    },
+    {
+      "key": "swapRetryInitialMs",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 2000,
+      "default": 2000,
+      "isDefault": true
+    },
+    {
+      "key": "swapRetryMaxMs",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 5000,
+      "default": 5000,
+      "isDefault": true
+    },
+    {
+      "key": "urgentRecentWriteMs",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 2000,
+      "default": 2000,
+      "isDefault": true
+    },
+    {
+      "key": "runLockWaitSeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 30,
+      "default": 30,
+      "isDefault": true
+    },
+    {
+      "key": "swapSlowNotifySeconds",
+      "group": "smart-swap",
+      "kind": "number",
+      "value": 30,
+      "default": 30,
+      "isDefault": true
+    },
+    {
+      "key": "wake.mode",
+      "group": "wake",
+      "kind": "enum",
+      "value": "notify",
+      "default": "notify",
+      "isDefault": true
+    },
+    {
+      "key": "wake.prompt",
+      "group": "wake",
+      "kind": "text",
+      "value": "continue",
+      "default": "continue",
+      "isDefault": true
+    },
+    {
+      "key": "wake.maxSessions",
+      "group": "wake",
+      "kind": "integer",
+      "value": 5,
+      "default": 5,
+      "isDefault": true
+    },
+    {
+      "key": "notify.channel",
+      "group": "notifications",
+      "kind": "enum",
+      "value": "auto",
+      "default": "auto",
+      "isDefault": true
+    },
+    {
+      "key": "notify.kinds.swap",
+      "group": "notifications",
+      "kind": "boolean",
+      "value": true,
+      "default": true,
+      "isDefault": true
+    },
+    {
+      "key": "notify.kinds.refusal",
+      "group": "notifications",
+      "kind": "boolean",
+      "value": true,
+      "default": true,
+      "isDefault": true
+    },
+    {
+      "key": "notify.kinds.guardPause",
+      "group": "notifications",
+      "kind": "boolean",
+      "value": true,
+      "default": true,
+      "isDefault": true
+    },
+    {
+      "key": "notify.kinds.alarm",
+      "group": "notifications",
+      "kind": "boolean",
+      "value": true,
+      "default": true,
+      "isDefault": true
+    },
+    {
+      "key": "notify.dialogTimeoutSeconds",
+      "group": "notifications",
+      "kind": "integer",
+      "value": 60,
+      "default": 60,
+      "isDefault": true
+    }
+  ]
+}

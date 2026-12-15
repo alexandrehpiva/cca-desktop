@@ -1,0 +1,148 @@
+/* Prioridade de uma conta: banner, caixa de prazo, detalhes e marcas da bandeja */
+
+.priority-banner {
+  display: grid;
+  gap: var(--space-2);
+}
+.priority-banner:empty {
+  display: none;
+}
+.priority-banner section {
+  display: grid;
+  gap: var(--space-2);
+}
+.priority-banner__line {
+  display: block;
+}
+.priority-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.priority-hint {
+  flex-basis: 100%;
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.priority-dialog {
+  display: grid;
+  gap: var(--space-3);
+  color: var(--text);
+}
+.priority-dialog fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.priority-dialog__fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-2);
+}
+.priority-dialog__colon {
+  padding-top: 2rem;
+  font-weight: 600;
+}
+.priority-dialog__shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.priority-dialog__ends {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.priority-dialog__explain {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+
+.priority-confirm {
+  display: grid;
+  gap: var(--space-3);
+  color: var(--text);
+}
+.priority-confirm__replace {
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+.priority-confirm__points {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+.priority-popover {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: start;
+  color: var(--text);
+}
+.priority-popover__time {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.priority-popover__sub {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.priority-popover__list {
+  display: grid;
+  gap: var(--space-2);
+  width: 100%;
+  margin: var(--space-2) 0 0;
+}
+.priority-popover__row {
+  display: grid;
+  gap: var(--space-1);
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border);
+}
+.priority-popover__row dt {
+  color: var(--text-muted);
+  font-size: var(--text-sm);
+}
+.priority-popover__row dd {
+  margin: 0;
+}
+
+/* Bandeja: a marca na linha da conta e a linha de estado ocupam a largura toda, sem espremer os números */
+.priority-rowmark,
+.priority-line {
+  display: flex;
+  gap: var(--space-2);
+  max-width: 100%;
+  padding: var(--space-1) var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font: inherit;
+  font-size: var(--text-xs);
+  text-align: left;
+  cursor: pointer;
+}
+.priority-rowmark {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+.priority-line {
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.priority-rowmark__time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+.priority-rowmark[data-warning],
+.priority-line[data-warning] {
+  background: var(--warn-soft);
+}

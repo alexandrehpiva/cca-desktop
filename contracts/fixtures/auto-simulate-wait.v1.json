@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "simulated": true,
+  "at": "2026-12-15T14:00:10.000Z",
+  "configFound": true,
+  "decision": {
+    "action": "wait",
+    "reason": "exit-blocked",
+    "from": "work-a",
+    "to": null,
+    "fromWorst": {
+      "percent": 88,
+      "window": "five-hour"
+    },
+    "toWorst": null,
+    "message": "Work A is blocked and no other account will do; the first one returns at 17:10.",
+    "excluded": [
+      {
+        "accountId": "work-d",
+        "reason": "slack 2% below the minimum of 5%"
+      }
+    ],
+    "rejected": [
+      {
+        "accountId": "work-b",
+        "reason": "blocked-until 2026-12-15T17:10:00.000Z"
+      }
+    ],
+    "comebackAt": "2026-12-15T17:10:00.000Z",
+    "comebackAccountId": "work-b",
+    "situationKey": null,
+    "waitingAccountIds": ["work-a", "work-b"],
+    "plan": {
+      "limitingWindow": "five-hour",
+      "resetAt": "2026-12-15T16:30:00.000Z",
+      "nearReset": false,
+      "exitAtPercent": 85,
+      "projectedPercent": 97.5,
+      "projectionExceeds": true,
+      "ratePerMinute": 0.4,
+      "minutesToLimit": 30,
+      "ceilingPercent": 95,
+      "lookaheadMinutes": 6,
+      "reachesExitBeforeNextCheck": false
+    },
+    "ranking": [],
+    "toRunway": {
+      "minutes": 140,
+      "window": "five-hour",
+      "loadPerMinute": 0.4,
+      "ratio": 1,
+      "source": "plan-prior",
+      "loadSource": "measured"
+    },
+    "followUpSoon": false
+  },
+  "measurements": [
+    {
+      "accountId": "work-a",
+      "measuredAt": "2026-12-15T13:59:09.000Z",
+      "ageMinutes": 1
+    },
+    {
+      "accountId": "work-b",
+      "measuredAt": "2026-12-15T13:56:00.000Z",
+      "ageMinutes": 4
+    },
+    {
+      "accountId": "work-c",
+      "measuredAt": "2026-12-15T13:56:00.000Z",
+      "ageMinutes": 4
+    }
+  ]
+}

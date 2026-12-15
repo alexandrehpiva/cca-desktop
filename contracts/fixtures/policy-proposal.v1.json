@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "defaultAllowed": {
+    "classes": ["work", "personal"],
+    "ids": []
+  },
+  "folderRules": [
+    {
+      "glob": "**/work/**",
+      "allowed": {
+        "classes": ["work"],
+        "ids": []
+      },
+      "note": "Work folders only accept work accounts."
+    }
+  ],
+  "isProposal": true
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "settings": {
+    "command": null,
+    "channel": "auto",
+    "kinds": {
+      "swap": true,
+      "refusal": true,
+      "guardPause": true,
+      "alarm": true
+    },
+    "dialogTimeoutSeconds": 60
+  },
+  "whatsapp": "not-connected",
+  "os": null,
+  "osSkippedBecause": "the desktop channel is switched off for this process (CCA_NOTIFY_OS=off)",
+  "wouldUse": "fallback"
+}

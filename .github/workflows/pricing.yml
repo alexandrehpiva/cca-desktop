@@ -1,0 +1,47 @@
+name: pricing
+
+# Atualiza pricing/prices.json a partir da página oficial de preços e abre um pull request com a mudança.
+# O script confere formato e limites de variação e deixa o arquivo como estava se algo não bater: nesse caso o
+# trabalho falha, nada é commitado e a pessoa vê o motivo no registro.
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: pricing
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
+        with:
+          node-version-file: .nvmrc
+      - name: Update the price table
+        run: node scripts/update-pricing.mjs
+      - name: Open a pull request when the table changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- pricing/prices.json; then
+            echo "The table did not change."
+            exit 0
+          fi
+          branch="pricing/$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add pricing/prices.json
+          git commit -m "chore(pricing): update the list price table"
+          git push origin "$branch"
+          gh pr create \
+            --title "chore(pricing): update the list price table" \
+            --body "Prices read from the official pricing page by scripts/update-pricing.mjs, which checked the format and the allowed change. Review the diff before merging."

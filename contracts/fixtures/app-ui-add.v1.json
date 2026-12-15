@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "confirm-required",
+    "requestId": 1,
+    "method": "button",
+    "action": "account-add",
+    "summary": "Add the account \"Personal B\" (personal-b): you will sign in twice in the browser, once to store it and once to measure its usage.",
+    "timeoutSeconds": 120
+  },
+  { "kind": "confirmed" },
+  {
+    "kind": "started",
+    "id": "personal-b",
+    "label": "Personal B",
+    "class": "personal",
+    "replace": false,
+    "steps": ["vault-login", "measurement-login"]
+  },
+  {
+    "kind": "browser-url",
+    "purpose": "vault",
+    "url": "https://login.example.com/oauth/authorize?state=fixture-1",
+    "host": "login.example.com",
+    "opened": true
+  },
+  { "kind": "code-required", "purpose": "vault", "optional": true },
+  { "kind": "code-received", "purpose": "vault" },
+  { "kind": "measurement-login" },
+  {
+    "kind": "browser-url",
+    "purpose": "measurement",
+    "url": "https://login.example.com/oauth/authorize?state=fixture-2",
+    "host": "login.example.com",
+    "opened": true
+  },
+  { "kind": "stored", "id": "personal-b", "label": "Personal B", "class": "personal", "replaced": false }
+]
